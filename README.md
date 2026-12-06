@@ -3,7 +3,8 @@
 
 An AI-powered web application that automatically **ranks resumes against a job description** using NLP and machine learning — eliminating manual shortlisting effort.
 
-🔗 **Live Demo:** [[https://your-app-name.streamlit.app](https://your-app-name.streamlit.app)](https://ai-resume-analyser-jrvhrmdhrtesssfgyq6zuf.streamlit.app/)
+🔗 **Live Demo:** [(https://ai-resume-analyser-jrvhrmdhrtesssfgyq6zuf.streamlit.app/)
+](https://ai-resume-analyser-jrvhrmdhrtesssfgyq6zuf.streamlit.app/)
 
 ---
 
